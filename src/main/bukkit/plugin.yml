@@ -1,4 +1,72 @@
 name: SimpleTabColors
 main: pro.marvin.minecraft.SimpleTabColors
-version: 1.0.1-lakuna.1
+version: 1.0.1-lakuna.2
 api-version: '1.21'
+
+permissions:
+  simpletabcolors.0:
+    description: Applies the black color/format to the tab list name
+    default: op
+  simpletabcolors.1:
+    description: Applies the dark blue color/format to the tab list name
+    default: op
+  simpletabcolors.2:
+    description: Applies the dark green color/format to the tab list name
+    default: op
+  simpletabcolors.3:
+    description: Applies the dark aqua color/format to the tab list name
+    default: op
+  simpletabcolors.4:
+    description: Applies the dark red color/format to the tab list name
+    default: op
+  simpletabcolors.5:
+    description: Applies the dark purple color/format to the tab list name
+    default: op
+  simpletabcolors.6:
+    description: Applies the gold color/format to the tab list name
+    default: op
+  simpletabcolors.7:
+    description: Applies the gray color/format to the tab list name
+    default: op
+  simpletabcolors.8:
+    description: Applies the dark gray color/format to the tab list name
+    default: op
+  simpletabcolors.9:
+    description: Applies the blue color/format to the tab list name
+    default: op
+  simpletabcolors.a:
+    description: Applies the green color/format to the tab list name
+    default: op
+  simpletabcolors.b:
+    description: Applies the aqua color/format to the tab list name
+    default: op
+  simpletabcolors.c:
+    description: Applies the red color/format to the tab list name
+    default: op
+  simpletabcolors.d:
+    description: Applies the light purple color/format to the tab list name
+    default: op
+  simpletabcolors.e:
+    description: Applies the yellow color/format to the tab list name
+    default: op
+  simpletabcolors.f:
+    description: Applies the white color/format to the tab list name
+    default: op
+  simpletabcolors.k:
+    description: Applies the magic (obfuscated) color/format to the tab list name
+    default: op
+  simpletabcolors.l:
+    description: Applies the bold color/format to the tab list name
+    default: op
+  simpletabcolors.m:
+    description: Applies the strikethrough color/format to the tab list name
+    default: op
+  simpletabcolors.n:
+    description: Applies the underline color/format to the tab list name
+    default: op
+  simpletabcolors.o:
+    description: Applies the italic color/format to the tab list name
+    default: op
+  simpletabcolors.r:
+    description: Applies the reset color/format to the tab list name
+    default: op
